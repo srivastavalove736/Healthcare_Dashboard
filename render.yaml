@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: healthcare-dashboard
+    runtime: python
+    buildCommand: "./build.sh"
+    startCommand: "gunicorn healthcare_dashboard.wsgi:application"
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: healthcare_dashboard.settings
