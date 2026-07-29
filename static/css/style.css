@@ -1,0 +1,380 @@
+/* ==========================
+   GENERAL
+========================== */
+body{
+
+opacity:0;
+transition:1s;
+
+}
+
+
+body{
+    background:linear-gradient(-45deg,#eef2ff,#f5f7fb,#dbeafe,#eef8ff);
+    background-size:400% 400%;
+    animation:bgMove 15s ease infinite;
+    font-family:'Segoe UI',sans-serif;
+}
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.bg-primary{
+
+background:linear-gradient(180deg,#0d6efd,#2563eb)!important;
+
+animation:slideLeft .8s;
+
+}
+
+@keyframes slideLeft{
+
+from{
+transform:translateX(-100%);
+}
+
+to{
+transform:translateX(0);
+}
+
+}
+
+.nav-link{
+
+border-radius:12px;
+padding:12px;
+font-size:18px;
+transition:.3s;
+
+}
+
+.nav-link:hover{
+
+background:white;
+color:#0d6efd!important;
+transform:translateX(8px);
+
+}
+
+.nav-link.active{
+
+background:white;
+color:#0d6efd!important;
+font-weight:bold;
+
+}
+
+/* ==========================
+   PAGE TITLE
+========================== */
+
+h1{
+
+font-weight:700;
+animation:zoomIn .8s;
+
+}
+
+@keyframes zoomIn{
+
+from{
+
+opacity:0;
+transform:scale(.7);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+/* ==========================
+   DASHBOARD CARDS
+========================== */
+
+.dashboard-card{
+
+border:none;
+border-radius:20px;
+overflow:hidden;
+cursor:pointer;
+transition:.35s;
+position:relative;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-12px);
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+}
+
+.dashboard-card::before{
+
+content:'';
+position:absolute;
+width:140px;
+height:140px;
+background:rgba(255,255,255,.15);
+border-radius:50%;
+top:-60px;
+right:-60px;
+transition:.5s;
+
+}
+
+.dashboard-card:hover::before{
+
+transform:scale(2);
+
+}
+
+.dashboard-card h2{
+
+font-size:50px;
+font-weight:bold;
+
+}
+
+.dashboard-card i{
+
+font-size:60px;
+opacity:.9;
+animation:floatIcon 3s infinite ease-in-out;
+transition:.3s;
+
+}
+
+.dashboard-card:hover i{
+
+transform:scale(1.2) rotate(-10deg);
+
+}
+
+@keyframes floatIcon{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(-8px);}
+100%{transform:translateY(0);}
+
+}
+
+/* Card Colors */
+
+.bg-primary{
+
+background:linear-gradient(135deg,#2563eb,#3b82f6)!important;
+
+}
+
+.bg-success{
+
+background:linear-gradient(135deg,#16a34a,#22c55e)!important;
+
+}
+
+.bg-warning{
+
+background:linear-gradient(135deg,#facc15,#f59e0b)!important;
+color:#222!important;
+
+}
+
+.bg-danger{
+
+background:linear-gradient(135deg,#dc2626,#ef4444)!important;
+
+}
+
+/* ==========================
+   TABLE CARDS
+========================== */
+
+.card{
+
+background:rgba(255,255,255,.85);
+
+backdrop-filter:blur(10px);    
+border:none;
+border-radius:18px;
+overflow:hidden;
+animation:fadeUp .8s;
+.btn{
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-3px);
+
+}
+}
+
+.card-header{
+
+font-weight:600;
+font-size:22px;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.table tbody tr{
+
+transition:.3s;
+
+}
+
+.table tbody tr:hover{
+
+background:#eef5ff;
+
+}
+
+/* ==========================
+   BADGES
+========================== */
+
+.badge{
+
+animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+0%{transform:scale(1);}
+50%{transform:scale(1.08);}
+100%{transform:scale(1);}
+
+}
+
+/* ==========================
+   SCROLL REVEAL
+========================== */
+
+.hidden{
+
+opacity:0;
+transform:translateY(40px);
+transition:.8s;
+
+}
+
+.show{
+
+opacity:1;
+transform:translateY(0);
+
+}
+.dashboard-card::after{
+
+content:'';
+
+position:absolute;
+
+top:-100%;
+
+left:-100%;
+
+width:250%;
+
+height:250%;
+
+background:linear-gradient(
+120deg,
+transparent,
+rgba(255,255,255,.35),
+transparent
+);
+
+transform:rotate(25deg);
+
+transition:.8s;
+
+}
+
+.dashboard-card:hover::after{
+
+left:100%;
+top:100%;
+
+}
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#f1f1f1;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#3b82f6;
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#2563eb;
+
+}
+
+.btn{
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-3px);
+
+}
